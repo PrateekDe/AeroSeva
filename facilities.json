@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Starbucks - Gate A16",
+    "type": "Food",
+    "latitude": 33.4352,
+    "longitude": -112.0078,
+    "description": "Coffee, snacks, and quick breakfast near Gate A16 in PHX Terminal 4.",
+    "imageName": "starbucks"
+  },
+  {
+    "id": 2,
+    "name": "Prayer Room - Terminal 4",
+    "type": "Prayer",
+    "latitude": 33.4355,
+    "longitude": -112.0085,
+    "description": "Quiet multi-faith prayer room on the mezzanine level.",
+    "imageName": "prayer_room"
+  },
+  {
+    "id": 3,
+    "name": "Drinking Water Fountain",
+    "type": "Water",
+    "latitude": 33.4359,
+    "longitude": -112.0079,
+    "description": "Filtered water refill station near restrooms by Gate B3.",
+    "imageName": "water_station"
+  }
+]
