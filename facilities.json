@@ -1,11 +1,11 @@
 [
   {
     "airport": "PHX",
-    "name": "Water bottle refill near Gate A10",
+    "name": "Water refill near Gate A10",
     "category": "Water",
     "terminal": "Terminal 4",
     "gate": "A10",
-    "description": "Bottle-fill station and fountain next to the restrooms.",
+    "description": "Bottle-fill station and fountain next to the restrooms and charging bar.",
     "lat": 33.4359,
     "lon": -112.0018
   },
@@ -15,38 +15,397 @@
     "category": "Lounge",
     "terminal": "Terminal 4",
     "gate": "B23",
-    "description": "Quiet lounge with showers and vegetarian options.",
+    "description": "Quiet lounge with showers, Wi-Fi and solid vegetarian options.",
     "lat": 33.4371,
     "lon": -112.0032
   },
   {
-    "airport": "CDG",
-    "name": "Prayer Room (Interfaith)",
+    "airport": "PHX",
+    "name": "Interfaith Prayer Room",
     "category": "Prayer",
-    "terminal": "Terminal 2E",
-    "gate": "K area",
-    "description": "Small quiet room with chairs, no booking required.",
-    "lat": 49.0047,
-    "lon": 2.5710
+    "terminal": "Terminal 4",
+    "gate": "C near food court",
+    "description": "Small, quiet room away from the food court noise, open most of the day.",
+    "lat": 33.4378,
+    "lon": -112.0050
   },
   {
+    "airport": "PHX",
+    "name": "Hydration + Device Charging Zone",
+    "category": "Water",
+    "terminal": "Terminal 3",
+    "gate": "E4",
+    "description": "Row of charging points with a drinking-water tap at the end of the hallway.",
+    "lat": 33.4370,
+    "lon": -112.0100
+  },
+
+  {
     "airport": "DEL",
-    "name": "Drinking water station near Gate 26",
+    "name": "RO Water Station by Gate 26",
     "category": "Water",
     "terminal": "T3 International",
     "gate": "26",
-    "description": "Free RO water near the washrooms; passengers can refill bottles.",
+    "description": "Free RO water dispenser next to the washrooms; easy bottle refill spot.",
     "lat": 28.5568,
     "lon": 77.0999
   },
   {
     "airport": "DEL",
-    "name": "Plaza Premium Lounge (Domestic)",
+    "name": "T3 Domestic Plaza Premium Lounge",
     "category": "Lounge",
     "terminal": "T3 Domestic",
     "gate": "36",
-    "description": "Popular lounge with Indian food and Wi-Fi.",
+    "description": "Busy but reliable lounge with Indian buffet, tea, and Wi-Fi.",
     "lat": 28.5581,
     "lon": 77.0905
+  },
+  {
+    "airport": "DEL",
+    "name": "International Departures Prayer Room",
+    "category": "Prayer",
+    "terminal": "T3 International",
+    "gate": "Near 18",
+    "description": "Simple prayer area with separate space and shoe racks outside.",
+    "lat": 28.5567,
+    "lon": 77.1010
+  },
+  {
+    "airport": "DEL",
+    "name": "Medical Assistance Desk",
+    "category": "Medical",
+    "terminal": "T3 Arrival",
+    "gate": "Arrivals hall",
+    "description": "24/7 first-aid desk close to baggage belts and information counter.",
+    "lat": 28.5559,
+    "lon": 77.0885
+  },
+
+  {
+    "airport": "HYD",
+    "name": "Drinking Water Near Gate 31",
+    "category": "Water",
+    "terminal": "Main Terminal",
+    "gate": "31",
+    "description": "RO water tap tucked between the washrooms and seating area.",
+    "lat": 17.2410,
+    "lon": 78.4293
+  },
+  {
+    "airport": "HYD",
+    "name": "Plaza Premium Lounge (Intl)",
+    "category": "Lounge",
+    "terminal": "International",
+    "gate": "Duty free zone",
+    "description": "Compact lounge with showers, chai, and simple hot snacks.",
+    "lat": 17.2402,
+    "lon": 78.4298
+  },
+  {
+    "airport": "HYD",
+    "name": "Prayer Room Opposite Gate 32",
+    "category": "Prayer",
+    "terminal": "Main Terminal",
+    "gate": "32",
+    "description": "Quiet room opposite the gate, usually empty during late-night departures.",
+    "lat": 17.2412,
+    "lon": 78.4288
+  },
+  {
+    "airport": "HYD",
+    "name": "Help Desk & Lost Items",
+    "category": "Help Desk",
+    "terminal": "Departure",
+    "gate": "Security exit",
+    "description": "Counter that handles minor medical issues, baggage questions, and directions.",
+    "lat": 17.2399,
+    "lon": 78.4290
+  },
+
+  {
+    "airport": "BLR",
+    "name": "South Dome Water Station",
+    "category": "Water",
+    "terminal": "T2",
+    "gate": "Gate 20 area",
+    "description": "Refill tap next to the greenery wall and seating cluster.",
+    "lat": 13.2020,
+    "lon": 77.7060
+  },
+  {
+    "airport": "BLR",
+    "name": "080 Lounge",
+    "category": "Lounge",
+    "terminal": "T1 Domestic",
+    "gate": "Central food court",
+    "description": "Stylish lounge with local coffee and plenty of power outlets.",
+    "lat": 13.1995,
+    "lon": 77.7065
+  },
+  {
+    "airport": "BLR",
+    "name": "Meditation & Prayer Corner",
+    "category": "Prayer",
+    "terminal": "T2",
+    "gate": "Near 25",
+    "description": "Small corner with floor seating and low lighting for a quick reset.",
+    "lat": 13.2015,
+    "lon": 77.7070
+  },
+  {
+    "airport": "BLR",
+    "name": "Medical Room & First Aid",
+    "category": "Medical",
+    "terminal": "T1 Arrival",
+    "gate": "Arrivals curbside",
+    "description": "Basic medical facility opposite the taxi stand and arrival exit.",
+    "lat": 13.1985,
+    "lon": 77.7055
+  },
+
+  {
+    "airport": "SFO",
+    "name": "Hydration Station Near Gate G12",
+    "category": "Water",
+    "terminal": "International Terminal G",
+    "gate": "G12",
+    "description": "Modern refill fountain and bottle station beside the restroom corridor.",
+    "lat": 37.6155,
+    "lon": -122.3899
+  },
+  {
+    "airport": "SFO",
+    "name": "SFO Museum Lounge Area",
+    "category": "Lounge",
+    "terminal": "Terminal 2",
+    "gate": "Near security",
+    "description": "Open seating with art displays, good for waiting out delays without boarding crowd.",
+    "lat": 37.6150,
+    "lon": -122.3890
+  },
+  {
+    "airport": "SFO",
+    "name": "Christian Science & Meditation Room",
+    "category": "Prayer",
+    "terminal": "Terminal 1",
+    "gate": "Pre-security",
+    "description": "Small quiet room open to everyone, away from main traffic.",
+    "lat": 37.6140,
+    "lon": -122.3860
+  },
+  {
+    "airport": "SFO",
+    "name": "Medical Services & Pharmacy",
+    "category": "Medical",
+    "terminal": "International",
+    "gate": "Arrival level",
+    "description": "Clinic and pharmacy combo on the arrivals level for quick checks and meds.",
+    "lat": 37.6148,
+    "lon": -122.3895
+  },
+
+  {
+    "airport": "JFK",
+    "name": "Hydration Point at Gate 8",
+    "category": "Water",
+    "terminal": "Terminal 4",
+    "gate": "8",
+    "description": "One of the quieter refill points in T4, opposite the coffee stand.",
+    "lat": 40.6430,
+    "lon": -73.7880
+  },
+  {
+    "airport": "JFK",
+    "name": "Delta Sky Club T4",
+    "category": "Lounge",
+    "terminal": "Terminal 4",
+    "gate": "B concourse",
+    "description": "Large lounge with runway views, showers, and snack bar.",
+    "lat": 40.6435,
+    "lon": -73.7870
+  },
+  {
+    "airport": "JFK",
+    "name": "Multi-faith Prayer Room",
+    "category": "Prayer",
+    "terminal": "Terminal 4",
+    "gate": "Retail corridor",
+    "description": "Small shared room with simple seating and neutral decor.",
+    "lat": 40.6425,
+    "lon": -73.7865
+  },
+  {
+    "airport": "JFK",
+    "name": "Urgent Care Corner",
+    "category": "Medical",
+    "terminal": "Terminal 4",
+    "gate": "Check-in hall",
+    "description": "First-aid spot near oversized baggage screening and airline desks.",
+    "lat": 40.6432,
+    "lon": -73.7890
+  },
+
+  {
+    "airport": "CDG",
+    "name": "Water Fountains Near K Gates",
+    "category": "Water",
+    "terminal": "Terminal 2E",
+    "gate": "K20–K29",
+    "description": "Row of fountains hidden behind the seating islands.",
+    "lat": 49.0047,
+    "lon": 2.5710
+  },
+  {
+    "airport": "CDG",
+    "name": "Air France Lounge 2E",
+    "category": "Lounge",
+    "terminal": "Terminal 2E",
+    "gate": "L concourse",
+    "description": "Flagship lounge with showers, hot meals and good espresso.",
+    "lat": 49.0035,
+    "lon": 2.5715
+  },
+  {
+    "airport": "CDG",
+    "name": "Interfaith Prayer Area",
+    "category": "Prayer",
+    "terminal": "Terminal 2F",
+    "gate": "Near security exit",
+    "description": "Quiet spot with a few chairs and soft lighting, shared by all faiths.",
+    "lat": 49.0030,
+    "lon": 2.5700
+  },
+  {
+    "airport": "CDG",
+    "name": "Medical Centre 2E",
+    "category": "Medical",
+    "terminal": "Terminal 2E",
+    "gate": "Check-in level",
+    "description": "Medical office near the airline help desks for minor emergencies.",
+    "lat": 49.0040,
+    "lon": 2.5695
+  },
+
+  {
+    "airport": "LHR",
+    "name": "Water Tap by Gate A10",
+    "category": "Water",
+    "terminal": "T5A",
+    "gate": "A10",
+    "description": "Popular refill spot next to the lift lobby.",
+    "lat": 51.4700,
+    "lon": -0.4543
+  },
+  {
+    "airport": "LHR",
+    "name": "British Airways Galleries Lounge",
+    "category": "Lounge",
+    "terminal": "T5",
+    "gate": "North",
+    "description": "Classic BA lounge with showers, coffee, and a decent quiet area.",
+    "lat": 51.4705,
+    "lon": -0.4540
+  },
+  {
+    "airport": "LHR",
+    "name": "Multi-faith Prayer Room T3",
+    "category": "Prayer",
+    "terminal": "T3",
+    "gate": "Pre-security",
+    "description": "Signposted prayer room near the check-in area, open during airport hours.",
+    "lat": 51.4710,
+    "lon": -0.4548
+  },
+  {
+    "airport": "LHR",
+    "name": "Heathrow Medical Centre",
+    "category": "Medical",
+    "terminal": "Central",
+    "gate": "Service corridor",
+    "description": "Shared medical facility serving several terminals, reachable via staff escort.",
+    "lat": 51.4695,
+    "lon": -0.4530
+  },
+
+  {
+    "airport": "DXB",
+    "name": "Water Station Near Gate B15",
+    "category": "Water",
+    "terminal": "Terminal 3",
+    "gate": "B15",
+    "description": "Cold water tap near the smoking room; easy to miss on first pass.",
+    "lat": 25.2520,
+    "lon": 55.3645
+  },
+  {
+    "airport": "DXB",
+    "name": "Emirates Business Lounge",
+    "category": "Lounge",
+    "terminal": "Terminal 3",
+    "gate": "Concourse B",
+    "description": "Huge lounge with showers, quiet zones and self-serve food.",
+    "lat": 25.2510,
+    "lon": 55.3650
+  },
+  {
+    "airport": "DXB",
+    "name": "Prayer Rooms B Gates",
+    "category": "Prayer",
+    "terminal": "Terminal 3",
+    "gate": "B10–B20",
+    "description": "Separate male and female prayer rooms tucked behind the restrooms.",
+    "lat": 25.2525,
+    "lon": 55.3660
+  },
+  {
+    "airport": "DXB",
+    "name": "Airport Clinic",
+    "category": "Medical",
+    "terminal": "Terminal 3",
+    "gate": "Link to metro",
+    "description": "24/7 clinic close to the connection bridge to the metro station.",
+    "lat": 25.2515,
+    "lon": 55.3635
+  },
+
+  {
+    "airport": "BOM",
+    "name": "Drinking Water Tap Near Gate 45",
+    "category": "Water",
+    "terminal": "T2 International",
+    "gate": "45",
+    "description": "Simple tap built into the wall across from the small snack counter.",
+    "lat": 19.0950,
+    "lon": 72.8740
+  },
+  {
+    "airport": "BOM",
+    "name": "Loyalty Lounge (T2)",
+    "category": "Lounge",
+    "terminal": "T2",
+    "gate": "Central pier",
+    "description": "Compact lounge with basic hot food and decent Wi-Fi.",
+    "lat": 19.0960,
+    "lon": 72.8745
+  },
+  {
+    "airport": "BOM",
+    "name": "Prayer Room Near Transfer Desk",
+    "category": "Prayer",
+    "terminal": "T2",
+    "gate": "Transfers level",
+    "description": "Quiet room next to the transfer information counter.",
+    "lat": 19.0940,
+    "lon": 72.8735
+  },
+  {
+    "airport": "BOM",
+    "name": "Medical & First Aid Booth",
+    "category": "Medical",
+    "terminal": "T2",
+    "gate": "Arrivals hall",
+    "description": "Booth handling minor health issues and handing out basic meds.",
+    "lat": 19.0935,
+    "lon": 72.8750
   }
 ]
